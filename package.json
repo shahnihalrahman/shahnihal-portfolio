@@ -2,7 +2,7 @@
   "name": "shahnihal-rahman-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Portfolio of Shahnihal Rahman — Applied AI & Digital Product Builder.",
+  "description": "Portfolio of Shahnihal Rahman \u2014 Applied AI & Digital Product Builder.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -31,7 +31,9 @@
     "eslint-config-next": "15.5.21",
     "postcss": "8.5.1",
     "tailwindcss": "3.4.19",
-    "typescript": "5.7.3"
+    "typescript": "5.7.3",
+    "@opennextjs/cloudflare": "1.20.20",
+    "wrangler": "^4.0.0"
   },
   "engines": {
     "node": ">=20.9.0"
